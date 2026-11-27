@@ -1,6 +1,11 @@
-# AI Automation Portfolio
+# AI Automation Portfolio (`tuth.site`)
 
-Professional portfolio website showcasing AI automation services and projects. Built with Next.js 15 and deployed on Cloudflare Pages.
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Next.js 15](https://img.shields.io/badge/Next.js-15-000?logo=nextdotjs&logoColor=white)](package.json)
+[![Tailwind CSS v4](https://img.shields.io/badge/Tailwind%20CSS-v4-06B6D4?logo=tailwindcss&logoColor=white)](postcss.config.mjs)
+[![Live Demo](https://img.shields.io/badge/Live-tuth.site-22c55e)](https://tuth.site)
+
+Personal developer & AI automation portfolio website built with **Next.js 15**, **React 19**, **TypeScript**, and **Tailwind CSS v4**, statically exported for **Cloudflare Pages**.
 
 **Live:** [https://tuth.site](https://tuth.site)
 
